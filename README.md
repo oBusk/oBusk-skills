@@ -1,4 +1,4 @@
-# @oBusk/skills
+# @oBusk/oBusk-skills
 
 Personal collection of agent skills, installable with [`pnpx skills`](https://npmx.dev/package/skills).
 
@@ -6,10 +6,10 @@ Personal collection of agent skills, installable with [`pnpx skills`](https://np
 
 ```bash
 # Browse and pick a skill interactively
-pnpx skills add oBusk/skills
+pnpx skills add oBusk/oBusk-skills
 
 # Install a specific skill directly
-pnpx skills add oBusk/skills --skill nextjs-project-checkup
+pnpx skills add oBusk/oBusk-skills --skill nextjs-project-checkup
 ```
 
 ## Install as a Claude plugin
@@ -18,7 +18,7 @@ The repository is also a plugin marketplace, with every skill in one plugin
 called `obusk-skills`. Skills installed this way are prefixed with the plugin
 name, like `/obusk-skills:agents-md`.
 
-To get the skills in every Claude Code cloud session, add `oBusk/skills` as a
+To get the skills in every Claude Code cloud session, add `oBusk/oBusk-skills` as a
 marketplace at [claude.ai/customize/plugins](https://claude.ai/customize/plugins),
 turn on the plugin, and start a new session. Turn on **Sync automatically** for
 the marketplace to pick up changes on each push to `main`.
@@ -26,7 +26,7 @@ the marketplace to pick up changes on each push to `main`.
 To install in the terminal instead:
 
 ```bash
-claude plugin marketplace add oBusk/skills
+claude plugin marketplace add oBusk/oBusk-skills
 claude plugin install obusk-skills@obusk
 ```
 
@@ -35,9 +35,9 @@ claude plugin install obusk-skills@obusk
 Generate a prompt for one skill, or start a supported coding agent with it directly, without writing any files to the project:
 
 ```bash
-pnpx skills use oBusk/skills@nextjs-project-checkup | claude
+pnpx skills use oBusk/oBusk-skills@nextjs-project-checkup | claude
 
-pnpx skills use oBusk/skills --skill nextjs-project-checkup --agent claude-code
+pnpx skills use oBusk/oBusk-skills --skill nextjs-project-checkup --agent claude-code
 ```
 
 ## Skills
