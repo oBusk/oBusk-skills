@@ -1,0 +1,15 @@
+{
+  "name": "obusk",
+  "description": "oBusk's personal collection of agent skills",
+  "owner": {
+    "name": "oBusk",
+    "url": "https://github.com/oBusk"
+  },
+  "plugins": [
+    {
+      "name": "obusk-skills",
+      "source": "./",
+      "description": "oBusk's personal collection of agent skills"
+    }
+  ]
+}

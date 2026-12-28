@@ -1,0 +1,10 @@
+{
+  "name": "obusk-skills",
+  "description": "oBusk's personal collection of agent skills",
+  "author": {
+    "name": "oBusk",
+    "url": "https://github.com/oBusk"
+  },
+  "homepage": "https://github.com/oBusk/skills",
+  "repository": "https://github.com/oBusk/skills"
+}
