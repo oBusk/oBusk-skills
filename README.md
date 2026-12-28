@@ -27,7 +27,7 @@ To install in the terminal instead:
 
 ```bash
 claude plugin marketplace add oBusk/oBusk-skills
-claude plugin install obusk-skills@obusk
+claude plugin install obusk-skills@obusk-skills
 ```
 
 ## Use without installing
