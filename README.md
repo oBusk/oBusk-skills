@@ -72,3 +72,7 @@ skills/
 1. Create `skills/<skill-name>/SKILL.md`.
 2. Give it a specific `description` — it's what discovery matches against.
 3. Add it to the table above.
+
+## License
+
+[MIT-0](LICENSE). Copy, change and reuse anything here, no attribution needed.
