@@ -2,6 +2,18 @@
 
 Personal collection of agent skills, installable with [`pnpx skills`](https://npmx.dev/package/skills).
 
+## Before you use them
+
+These skills are written for my own projects and encode my preferences, such as
+pnpm, Vercel and [`@obusk/pnpm-plugin-defaults`](https://www.npmjs.com/package/@obusk/pnpm-plugin-defaults).
+They change whenever my preferences do, without versions or a changelog. Fork
+the repository if you want something stable or want different defaults.
+
+A skill is instructions that your agent follows with your permissions, so read
+one before you install it. `nextjs-project-checkup` and `vercel-bot-policy` can
+use your logged-in Vercel CLI. They are told to ask before changing anything,
+but approved firewall changes are live at once.
+
 ## Install
 
 ```bash
@@ -72,3 +84,13 @@ skills/
 1. Create `skills/<skill-name>/SKILL.md`.
 2. Give it a specific `description` — it's what discovery matches against.
 3. Add it to the table above.
+
+## Contributing
+
+[Issues](https://github.com/oBusk/oBusk-skills/issues) and pull requests that
+fix something wrong or outdated are welcome. For a new skill or a different
+preference, a fork is usually the better home.
+
+## License
+
+[MIT-0](LICENSE). Copy, change and reuse anything here, no attribution needed.
