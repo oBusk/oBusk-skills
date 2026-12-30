@@ -30,8 +30,13 @@ for the few updates that earn it.
   major
 - the majors in between, when `outdated` jumps past one
 
-If the repo has its own update guide, follow it. Versions younger than the repo's
-`minimumReleaseAge` aren't candidates yet.
+If the repo has its own update guide, follow it.
+
+Take target versions from `pnpm outdated`, which leaves out releases that are too new for
+`minimumReleaseAge`. `pnpm view` includes them, so check the publish date of a version you
+found that way. The age is often set by a plugin in `configDependencies`, and
+`pnpm config` doesn't show those values. A too-new version fails to install with
+`ERR_PNPM_NO_MATURE_MATCHING_VERSION`, which names the cutoff: use an older version.
 
 Packages that must move together (a framework and its plugins, a runtime and its types)
 are one update from here on.
