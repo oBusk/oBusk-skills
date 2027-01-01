@@ -22,12 +22,15 @@ Use in this order. Do not skip down a rung until the current one fails.
    `list_teams`. `get_project` returns a **trimmed** object with no analytics,
    no resource config and no firewall data — never read configuration state
    from it.
-3. **claude-in-chrome** — last resort, with the user's go-ahead, when the CLI is
-   unauthenticated and they would rather not log in.
+3. **Browser automation** (e.g. `claude-in-chrome` or Antigravity's built-in
+   browser) — last resort, with the user's go-ahead, when the CLI is
+   unauthenticated and they would rather not log in (local sessions only;
+   remote sandboxes cannot interactively log in to Vercel).
 
 Tools are whatever the session happens to have, so probe rather than assume: if
 `pnpx vercel whoami` fails, report every platform check as `unknown — CLI not
-authenticated` and tell the user to run `pnpx vercel login`. Do not guess.
+authenticated` and tell the user to run `pnpx vercel login` (or configure
+`VERCEL_TOKEN` in cloud environments). Do not guess.
 
 ## Step 0 — Identify the project
 
