@@ -1,0 +1,13 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "obusk-skills",
+  "displayName": "oBusk Skills",
+  "description": "oBusk's personal collection of agent skills",
+  "author": {
+    "name": "oBusk",
+    "url": "https://github.com/oBusk"
+  },
+  "homepage": "https://github.com/oBusk/oBusk-skills",
+  "repository": "https://github.com/oBusk/oBusk-skills",
+  "license": "MIT-0"
+}

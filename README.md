@@ -42,6 +42,28 @@ claude plugin marketplace add oBusk/oBusk-skills
 claude plugin install obusk-skills@obusk-skills
 ```
 
+## Install in Antigravity
+
+Local (App, CLI, IDE):
+
+```bash
+agy plugin install https://github.com/oBusk/oBusk-skills
+```
+
+Or clone the repository and point `~/.gemini/config/skills.json` at its `skills/`
+directory so `git pull` picks up changes without reinstalling:
+
+```json
+{
+  "entries": [{ "path": "~/path/to/oBusk-skills/skills" }]
+}
+```
+
+Cloud (Remote Agents): custom GitHub plugins aren't supported there yet, so
+upload each folder under `skills/` via **Plugins → Skills → + (Add Skill)**.
+Uploaded skills are stored on your Google account across all remote sessions;
+re-upload a folder after editing it.
+
 ## Use without installing
 
 Generate a prompt for one skill, or start a supported coding agent with it directly, without writing any files to the project:
@@ -67,10 +89,14 @@ Each skill lives in its own directory under `skills/`, with a `SKILL.md`
 containing YAML frontmatter (`name`, `description`) and instructions in the
 body.
 
-`.claude-plugin/` holds the plugin and marketplace manifests. `plugin.json`
-has no `version` on purpose: without one, every commit counts as an update.
+`.claude-plugin/` holds the Claude Code plugin and marketplace manifests.
+`.antigravity-plugin/plugin.json` is the Antigravity plugin manifest. Neither
+`plugin.json` has a `version` on purpose: without one, every commit counts as
+an update.
 
 ```
+.antigravity-plugin/
+  plugin.json
 .claude-plugin/
   marketplace.json
   plugin.json

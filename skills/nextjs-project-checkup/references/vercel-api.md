@@ -69,8 +69,8 @@ Re-read the project afterwards and confirm `fluid` flipped;
 ### Web Analytics
 
 Enabling analytics from the API is not exposed as a documented endpoint. Do the
-dashboard toggle, or `claude-in-chrome`, and confirm by re-reading
-`webAnalytics.enabledAt`.
+dashboard toggle, or browser automation (`claude-in-chrome` or a local agent
+browser), and confirm by re-reading `webAnalytics.enabledAt`.
 
 ## Known breakage
 
