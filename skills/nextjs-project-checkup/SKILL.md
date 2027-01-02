@@ -68,6 +68,9 @@ deliberate, not stale — suppress them in pass 2. Pass 3 exists because they
 would otherwise fall through the gap between passes 1 and 2 and stop being
 checked at all.
 
+The checkup only lists majors. To find out what one would break or bring, name the
+`review-updates` skill in the report; do not investigate it from here.
+
 Read a declared range as intent, not as a style error: `~` on `typescript` is
 correct. Moving `typescript` to 6 breaks **projects that rely on global types**
 (a test runner's `describe`/`it`/`expect`) unless `tsconfig.json` gains a `types`
